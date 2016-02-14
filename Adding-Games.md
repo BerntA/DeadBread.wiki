@@ -1,4 +1,3 @@
-#Adding a game
 ###Example Script:
 ```
 "GameData"
