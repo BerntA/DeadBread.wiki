@@ -1,4 +1,4 @@
-This is a vital part for DeadBread, the version control system is very useful, thankfully this process is very simple.
+This is a vital part, the version control system is very useful, thankfully this process is very simple.
 
 ###Example Script:
 ```
