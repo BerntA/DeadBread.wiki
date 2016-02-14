@@ -50,6 +50,7 @@
   - [x] Half-Life
 
 ###Finally
-Save your script and upload it to your webserver, in order to load your file in the application you need to make sure that the manifest.txt file loads the file you upload to your webserver, the manifest file is located under BaseLauncher/config/manifest.txt
+Save your script and upload it to your webserver, in order to load your file in the application you need to make sure that the manifest.txt file loads the file you uploaded to your webserver, the manifest file is located under BaseLauncher/config/manifest.txt
 
+####Example:
 **"GameDataURL" "http://www.blabla.com/DeadBread/GameSelection.txt"**
