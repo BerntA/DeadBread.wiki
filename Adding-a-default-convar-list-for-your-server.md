@@ -1,7 +1,7 @@
 This is basically just a list of default convars to set.
 Create a file named **gameroot**_server.txt under BaseLauncher/config/
 
-###Example Script:
+### Example Script:
 ```
 // disable clients' ability to pause the server
 pausable 0
