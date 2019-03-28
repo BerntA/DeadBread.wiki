@@ -1,6 +1,6 @@
 To add convars basically create a file named **gameroot**_convars.txt under BaseLauncher/config/
 
-###Example Script:
+### Example Script:
 ```
 BOOL 1 bb2_allow_latejoin <Allow Late Joining> <If this is zero then anyone who joins the game after roundstart will spawn as zombies by default.>
 BOOL 0 bb2_allow_profile_system <Allow Profile System> <Allow users to save and load their global stats.>
@@ -9,7 +9,7 @@ INT 0 bb2_allow_mercy <Mercy Value> <If this value is higher than zero its value
 INT 2 bb2_roundstart_requiredplayers <Required Players> <How many players are required to start a round?>
 ```
 
-###Now some in depth explanations
+### Now some in depth explanations
 The first part specifies the data type:
 * **Available Types**:
   - [x] BOOL
