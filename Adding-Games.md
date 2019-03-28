@@ -1,4 +1,4 @@
-###Example Script:
+### Example Script:
 ```
 "GameData"
 { 
@@ -27,7 +27,7 @@
 }
 ```
 
-###Now some in depth explanations
+### Now some in depth explanations
 * **AppID**: If your game/mod is Steam based then set an appid to use, here's a link which contain some available appids https://developer.valvesoftware.com/wiki/Steam_Application_IDs
 * **Engine**: Which engine should the game/mod run?
 * **StartupArgs**: Default arguments to be passed in when starting the game/mod.
@@ -49,7 +49,7 @@
   - [x] Half-Life 2
   - [x] Half-Life
 
-###Finally
+### Finally
 Save your script and upload it to your webserver, in order to load your file in the application you need to make sure that the manifest.txt file loads the file you uploaded to your webserver, the manifest file is located under BaseLauncher/config/manifest.txt
 
 **Example**: "GameDataURL" "http://www.blabla.com/DeadBread/GameSelection.txt"
